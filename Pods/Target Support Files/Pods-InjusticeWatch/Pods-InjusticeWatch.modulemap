@@ -1,0 +1,6 @@
+framework module Pods_InjusticeWatch {
+  umbrella header "Pods-InjusticeWatch-umbrella.h"
+
+  export *
+  module * { export * }
+}
